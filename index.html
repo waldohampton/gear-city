@@ -1779,7 +1779,7 @@ let si = 0;
 speedBtn.addEventListener('click', () => {
   si = (si + 1) % speeds.length;
   state.cycle = speeds[si];
-  speedBtn.textContent = 'Day: ' + Math.round(state.cycle / 60) + ' min';
+  speedBtn.textContent = state.cycle >= 120 ? 'Day: ' + Math.round(state.cycle / 60) + ' min' : 'Day: ' + state.cycle + ' s';
 });
 orbitBtn.addEventListener('click', () => {
   state.orbit = !state.orbit;
